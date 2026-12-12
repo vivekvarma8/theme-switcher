@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Responsive Breakpoints (320px to 1920px+ and 100%-200% zoom)
+   ========================================================================== */
+
+/* Large Desktop & Laptop (1024px-1439px) */
+@media (max-width: 1200px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .dashboard-grid > :last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Tablet & Below (<= 1023px): 2-column stats grid + adaptive sidebar */
+@media (max-width: 1023px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .loading-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .sidebar {
+    width: 268px;
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-elevated);
+  }
+
+  .sidebar.is-open {
+    transform: translateX(0);
+  }
+
+  .sidebar-backdrop.is-open {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background-color: rgba(11, 17, 32, 0.52);
+    z-index: 35;
+  }
+
+  .sidebar-close-btn {
+    display: inline-flex;
+  }
+
+  .main-wrapper {
+    margin-left: 0;
+    padding: var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .two-col-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tablet Portrait (<= 767px) */
+@media (max-width: 767px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .user-meta {
+    display: none;
+  }
+
+  .user-pill {
+    padding: 3px;
+  }
+}
+
+/* Standard & Large Mobile (<= 639px): Single-row compact topbar + search toggle */
+@media (max-width: 639px) {
+  .search-field--desktop {
+    display: none;
+  }
+
+  .mobile-search-toggle {
+    display: inline-flex;
+  }
+
+  .topbar {
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-lg);
+    gap: var(--space-2);
+  }
+
+  .topbar-right {
+    gap: var(--space-2);
+  }
+
+  .loading-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Standard Mobile & Reference 381px (<= 479px): 12px outer padding, 10-12px card gaps */
+@media (max-width: 479px) {
+  .main-wrapper {
+    padding: var(--space-3);
+    gap: var(--space-3);
+  }
+
+  .page-stack {
+    gap: var(--space-3);
+  }
+
+  .stats-grid {
+    gap: 10px;
+  }
+
+  .stat-card {
+    padding: 14px;
+    min-height: 112px;
+    gap: var(--space-2);
+    border-radius: var(--radius-lg);
+  }
+
+  .stat-card__label {
+    font-size: 0.8125rem;
+  }
+
+  .stat-card__icon-circle {
+    width: 28px;
+    height: 28px;
+  }
+
+  .card {
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+  }
+
+  .task-row__head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2);
+  }
+
+  .control-group {
+    width: 100%;
+  }
+
+  .control-label {
+    width: 100%;
+    margin-bottom: 2px;
+  }
+
+  .page-header-actions {
+    width: 100%;
+  }
+
+  .page-header-actions .btn {
+    flex: 1;
+  }
+}
+
+/* Small Mobile (<= 374px, including 320px) */
+@media (max-width: 374px) {
+  .theme-switcher__segment {
+    padding: 4px 9px;
+    font-size: 0.75rem;
+    min-height: 36px;
+  }
+
+  .mobile-menu-btn,
+  .mobile-search-toggle {
+    width: 40px;
+    height: 40px;
+  }
+
+  .user-avatar {
+    width: 30px;
+    height: 30px;
+  }
+
+  .stat-card {
+    padding: 12px;
+  }
+}

@@ -1,0 +1,174 @@
+/* ==========================================================================
+   Creare Mind - Theme Switcher Design System Tokens
+   Centralized CSS custom properties for Light and Dark modes
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+
+  /* Typography Scale */
+  --text-page-title: 1.875rem; /* 30px */
+  --text-section-title: 1.1875rem; /* 19px */
+  --text-card-title: 1rem; /* 16px */
+  --text-body: 0.9375rem; /* 15px */
+  --text-supporting: 0.8125rem; /* 13px */
+  --text-caption: 0.75rem; /* 12px */
+
+  /* 4px / 8px Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+
+  /* Corner Radii */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 18px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 160ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --transition-theme: 200ms cubic-bezier(0.2, 0.8, 0.2, 1);
+
+  /* Layout */
+  --sidebar-width: 244px;
+}
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  /* Backgrounds & Surfaces */
+  --color-bg-main: #edf0f8;
+  --color-bg-sidebar: #f4f6fc;
+  --color-bg-card: #ffffff;
+  --color-bg-elevated: #f8faff;
+  --color-bg-hover: #eef2ff;
+  --color-bg-input: #ffffff;
+  --color-logo-surface: #f4f6fc;
+
+  /* Brand & Accents */
+  --color-primary: #2047f4;
+  --color-primary-hover: #1738d5;
+  --color-deep-navy: #10246a;
+  --color-accent-soft: #e8edff;
+  --color-accent-text: #1b3fd9;
+  --gradient-hero-card: linear-gradient(135deg, #2047f4 0%, #10246a 100%);
+  --color-hero-text: #ffffff;
+  --color-hero-subtext: rgba(255, 255, 255, 0.86);
+  --color-hero-pill-bg: rgba(255, 255, 255, 0.94);
+  --color-hero-pill-text: #10246a;
+
+  /* Text Hierarchy */
+  --color-text-primary: #101828;
+  --color-text-secondary: #4e5d73;
+  --color-text-muted: #5a6980;
+  --color-text-on-primary: #ffffff;
+
+  /* Borders */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+
+  /* Status Colors */
+  --color-success: #059669;
+  --color-success-text: #046c4e;
+  --color-success-soft: #e6f7f1;
+  --color-warning: #b45309;
+  --color-warning-text: #92400e;
+  --color-warning-soft: #fef3c7;
+  --color-error: #dc2626;
+  --color-error-text: #b91c1c;
+  --color-error-soft: #fee2e2;
+  --color-info: #2047f4;
+  --color-info-soft: #e8edff;
+
+  /* Shadows */
+  --shadow-card: 0 2px 8px rgba(16, 24, 40, 0.04),
+    0 1px 2px rgba(16, 24, 40, 0.03);
+  --shadow-hero: 0 10px 24px rgba(32, 71, 244, 0.2);
+  --shadow-elevated: 0 12px 28px rgba(16, 24, 40, 0.12);
+
+  /* Focus & Scrollbars */
+  --focus-ring-color: #2047f4;
+  --focus-ring: 0 0 0 3px rgba(32, 71, 244, 0.28);
+  --scrollbar-thumb: #cbd5e1;
+  --scrollbar-track: #edf0f8;
+
+  /* Charts & Skeletons */
+  --chart-bar-primary: #2047f4;
+  --chart-bar-track: #e6ebf5;
+  --skeleton-base: #e6ebf5;
+  --skeleton-highlight: #f3f6fc;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  /* Backgrounds & Surfaces */
+  --color-bg-main: #0b1120;
+  --color-bg-sidebar: #111827;
+  --color-bg-card: #172033;
+  --color-bg-elevated: #1e293b;
+  --color-bg-hover: #24324a;
+  --color-bg-input: #1e293b;
+  --color-logo-surface: #f4f6fc;
+
+  /* Brand & Accents */
+  --color-primary: #7090ff;
+  --color-primary-hover: #93aaff;
+  --color-deep-navy: #0f1f54;
+  --color-accent-soft: rgba(112, 144, 255, 0.16);
+  --color-accent-text: #93aaff;
+  --gradient-hero-card: linear-gradient(135deg, #274bff 0%, #10246a 100%);
+  --color-hero-text: #ffffff;
+  --color-hero-subtext: rgba(241, 245, 249, 0.88);
+  --color-hero-pill-bg: rgba(255, 255, 255, 0.94);
+  --color-hero-pill-text: #10246a;
+
+  /* Text Hierarchy */
+  --color-text-primary: #f1f5f9;
+  --color-text-secondary: #a5b4c8;
+  --color-text-muted: #94a3b8;
+  --color-text-on-primary: #0b1120;
+
+  /* Borders */
+  --color-border: #334155;
+  --color-border-strong: #475569;
+
+  /* Status Colors */
+  --color-success: #34d399;
+  --color-success-text: #6ee7b7;
+  --color-success-soft: rgba(52, 211, 153, 0.15);
+  --color-warning: #fbbf24;
+  --color-warning-text: #fcd34d;
+  --color-warning-soft: rgba(251, 191, 36, 0.15);
+  --color-error: #f87171;
+  --color-error-text: #fca5a5;
+  --color-error-soft: rgba(248, 113, 113, 0.15);
+  --color-info: #7090ff;
+  --color-info-soft: rgba(112, 144, 255, 0.16);
+
+  /* Shadows */
+  --shadow-card: 0 2px 10px rgba(0, 0, 0, 0.24),
+    0 1px 2px rgba(0, 0, 0, 0.18);
+  --shadow-hero: 0 10px 24px rgba(23, 56, 213, 0.32);
+  --shadow-elevated: 0 14px 32px rgba(0, 0, 0, 0.45);
+
+  /* Focus & Scrollbars */
+  --focus-ring-color: #93aaff;
+  --focus-ring: 0 0 0 3px rgba(147, 170, 255, 0.36);
+  --scrollbar-thumb: #334155;
+  --scrollbar-track: #0b1120;
+
+  /* Charts & Skeletons */
+  --chart-bar-primary: #7090ff;
+  --chart-bar-track: #243047;
+  --skeleton-base: #1e293b;
+  --skeleton-highlight: #2a3952;
+}
