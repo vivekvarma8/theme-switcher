@@ -22,5 +22,5 @@
 | Documented integration example & implementation notes | `README.md`, `docs/COMPONENT_API.md`, `docs/IMPLEMENTATION.md` | File inspection + link verification | **PASS** |
 | Zero application-generated console errors | `src/` components and build | Chrome `vite preview` runtime console check (`consoleErrors: []`, `exceptions: []`) | **PASS** |
 | Actual prototype screenshots (13 views) | `docs/screenshots/01-*.png` through `13-*.png` | Visual inspection via `read_file` | **PASS** |
-| PowerPoint presentation (`Creare Mind - Theme Switcher - G VIVEK VARMA.pptx`) | `docs/Creare Mind - Theme Switcher - G VIVEK VARMA.pptx` | OpenXML validation (8 slides, 7 embedded images) | **PASS** (live public URL to be added on Slide 8 after Vercel deploy) |
-| Public Vercel deployment & live URL verification | `vercel.json` | Pending user GitHub/Vercel authentication | **NOT VERIFIED** |
+| PowerPoint presentation (`Creare Mind - Theme Switcher - G VIVEK VARMA.pptx`) | `docs/Creare Mind - Theme Switcher - G VIVEK VARMA.pptx` | OpenXML validation (8 slides, 7 embedded images, clickable Slide 8 links) | **PASS** |
+| Public Vercel deployment & live URL verification | `vercel.json`, `https://themeswitcher-crearemind.vercel.app/` | Incognito headless Chrome check (HTTP 200, reload persistence, mobile 381px, 0 console errors) | **PASS** |

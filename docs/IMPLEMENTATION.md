@@ -62,8 +62,8 @@ Build a standalone, reusable theme-switching module and supporting prototype wor
   - **Drawer Scroll Lock:** Opening the mobile navigation drawer sets `document.body.style.overflow = 'hidden'`, moves focus to the close button, closes on Escape/outside click/navigation, and restores focus on close.
 - Accessibility features include semantic landmarks, skip link, `:focus-visible` rings, `aria-pressed` states on theme buttons and interactive statistics cards, `aria-expanded` on expandable task rows and mobile toggles, `ArrowLeft`/`ArrowRight` keyboard navigation in segmented mode, icon+text status labels and `@media (prefers-reduced-motion: reduce)`.
 
-## 9. Deployment Readiness & Known Limitations
+## 9. Deployment & Known Limitations
 
 - `vercel.json` configures Vite framework preset, `npm run build`, `dist` output, and SPA fallback rewrites without hardcoded `localhost` URLs or environment secrets.
+- Deployed and verified publicly at `https://themeswitcher-crearemind.vercel.app/` (source hosted at `https://github.com/vivekvarma8/theme-switcher`).
 - Persistence is scoped to the local browser via `localStorage`.
-- Live deployed origin verification awaits GitHub push and Vercel import using your own account credentials.

@@ -171,11 +171,11 @@ Captured from the production preview build (`npm run preview`):
 ## Known Limitations
 
 - Theme preferences are stored locally in the user's browser (`localStorage`), so settings stay scoped to that browser profile rather than syncing across devices.
-- Public deployment on Vercel awaits connecting the GitHub repository (`https://github.com/vivekvarma8/theme-switcher`) and verifying the live origin.
 
-## Repository
+## Links
 
-- GitHub: [https://github.com/vivekvarma8/theme-switcher](https://github.com/vivekvarma8/theme-switcher)
+- Live Demo: [https://themeswitcher-crearemind.vercel.app/](https://themeswitcher-crearemind.vercel.app/)
+- GitHub Repository: [https://github.com/vivekvarma8/theme-switcher](https://github.com/vivekvarma8/theme-switcher)
 
 ## Author
 

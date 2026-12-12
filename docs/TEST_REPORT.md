@@ -78,7 +78,20 @@ Additional headless Chrome functional checks:
 
 ---
 
-## 4. Untested Scenarios
+## 4. Public Vercel Deployment Verification (`https://themeswitcher-crearemind.vercel.app/`)
 
-- **Public Deployed URL & Incognito Check:** **NOT VERIFIED** — Vercel deployment awaits user GitHub/Vercel authentication.
-- **Physical Touch Device & Screen Reader Audio:** Simulated touch/mobile metrics and ARIA semantics passed; manual check on a physical phone and NVDA/VoiceOver is recommended post-deploy.
+Executed in headless Chrome (`--incognito`, no authentication):
+
+| Check | Result | Observed Evidence |
+| --- | --- | --- |
+| Public Access & Assets | **PASS** | Root (`/`), nested route (`/appearance`), and `/creare-mind-logo.png` all returned HTTP `200`; logo `naturalWidth > 0` |
+| Desktop Light & Dark Reload Persistence | **PASS** | Switched to Dark Mode and reloaded on `.vercel.app` origin (`dataset.theme === "dark"`, `stored === "dark"`) |
+| Datasets, States & Appearance | **PASS** | Verified Appearance saved status, Dataset B (`Customer Support Portal`), Error state, and Retry recovery |
+| Mobile Layout (381 × 498) | **PASS** | `scrollWidth = 381`, `overflow = false` |
+| Console Errors & Exceptions | **PASS** | `consoleErrors: []`, `exceptions: []` |
+
+---
+
+## 5. Untested Scenarios
+
+- **Physical Touch Device & Screen Reader Audio:** Simulated touch/mobile metrics and ARIA semantics passed; manual check on a physical phone and NVDA/VoiceOver is optional follow-up verification.
